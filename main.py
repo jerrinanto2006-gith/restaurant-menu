@@ -184,7 +184,7 @@ def draw_button(rectangle, label, action, value=None, style="white"):
 
     draw_centered_text(label, rectangle.centerx, rectangle.centery, font_regular, text_color)
 
-    # When a menu list is clipped for scrolling, only its visible part should
+    # When a menu list is clipped for scrolling, only its visible part
     # respond to clicks. For normal buttons, the clip is the whole screen.
     visible_rectangle = rectangle.clip(screen.get_clip())
     if visible_rectangle.width > 0 and visible_rectangle.height > 0:
